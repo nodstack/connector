@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@nodstack/sdk-typescript':
+        specifier: link:../sdk-typescript
+        version: link:../sdk-typescript
       qrcode:
         specifier: 1.5.4
         version: 1.5.4

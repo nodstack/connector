@@ -1,8 +1,8 @@
 import { existsSync, lstatSync, unlinkSync } from "node:fs";
 import { connect } from "node:net";
 import { once } from "node:events";
-import { socketPath } from "../shared/socket.ts";
-import { remote } from "../shared/remote.ts";
+import { socketPath } from "@nodstack/sdk-typescript/socket";
+import { remote } from "@nodstack/sdk-typescript/remote";
 import { config } from "./config.ts";
 import { bridge } from "./bridge.ts";
 process.umask(0o077);

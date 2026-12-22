@@ -4,10 +4,10 @@ import { connect } from "node:net";
 import { spawnSync } from "node:child_process";
 import { hostname } from "node:os";
 import { config, configPath, ensurePrivate } from "../connector/config.ts";
-import { channel, socketPath } from "../shared/socket.ts";
-import { run } from "../shared/client.ts";
-import { remote } from "../shared/remote.ts";
-import { key } from "../shared/wire.ts";
+import { channel, socketPath } from "@nodstack/sdk-typescript/socket";
+import { run } from "@nodstack/sdk-typescript/client";
+import { remote } from "@nodstack/sdk-typescript/remote";
+import { key } from "@nodstack/sdk-typescript/wire";
 const [command, arg, ...args] = process.argv.slice(2);
 const version = () =>
   spawnSync("pi", ["--version"], {

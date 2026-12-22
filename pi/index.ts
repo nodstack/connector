@@ -1,7 +1,7 @@
 import { Type } from "typebox";
 import { gate, gated } from "../gate.ts";
 import { createHash } from "node:crypto";
-import { run, ask, type Job } from "../shared/client.ts";
+import { run, ask, type Job } from "@nodstack/sdk-typescript/client";
 // Narrow structural subset of Pi 1.10.0. Pi loads this file directly via -e.
 type Context = {
   cwd: string;

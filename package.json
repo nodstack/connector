@@ -14,6 +14,7 @@
     "start": "node connector/main.ts"
   },
   "dependencies": {
+    "@nodstack/sdk-typescript": "link:../sdk-typescript",
     "qrcode": "1.5.4",
     "typebox": "1.3.27",
     "zod": "4.6.7"

@@ -1,8 +1,8 @@
 import { mkdirSync, lstatSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { home } from "../shared/socket.ts";
+import { home } from "@nodstack/sdk-typescript/socket";
 import { z } from "zod";
-import { pairing } from "../shared/wire.ts";
+import { pairing } from "@nodstack/sdk-typescript/wire";
 export const configPath = join(home, "host.json");
 export function ensurePrivate() {
   mkdirSync(home, { mode: 0o700, recursive: true });

@@ -2,9 +2,9 @@ import { createServer, type Socket } from "node:net";
 import { randomUUID } from "node:crypto";
 import { setTimeout as delay } from "node:timers/promises";
 import { isDeepStrictEqual } from "node:util";
-import { channel } from "../shared/socket.ts";
-import { proposal, result, type Decision } from "../shared/wire.ts";
-import type { remote } from "../shared/remote.ts";
+import { channel } from "@nodstack/sdk-typescript/socket";
+import { proposal, result, type Decision } from "@nodstack/sdk-typescript/wire";
+import type { remote } from "@nodstack/sdk-typescript/remote";
 
 export function bridge(api: ReturnType<typeof remote>, interval = 1000) {
   async function session(socket: Socket) {

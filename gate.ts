@@ -1,8 +1,8 @@
 import { createHash, randomUUID } from "node:crypto";
 import { realpathSync, lstatSync } from "node:fs";
 import { basename, relative, resolve, sep } from "node:path";
-import { exchange, secret } from "./shared/client.ts";
-import { proposal, type Proposal } from "./shared/wire.ts";
+import { exchange, secret } from "@nodstack/sdk-typescript/client";
+import { proposal, type Proposal } from "@nodstack/sdk-typescript/wire";
 
 const actions = new Map<string, NonNullable<Proposal["operation"]>["action"]>([
   ["ls", "list"],
